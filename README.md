@@ -20,7 +20,7 @@ To understand and practice essential networking commands and learn how to analyz
 
 Repository Contents
 
-- `COMPUTER NETWORKS.docx` – Complete practical documentation with command outputs and screenshots.
+- `EXP1[CN].docx` – Complete practical documentation with command outputs and screenshots.
 
 Tools Used
 
